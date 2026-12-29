@@ -1,11 +1,28 @@
  {
- "acc" : [
+ "acc_bss" : [
   "/acc/acc_bss/AccordeonBass_n032.wav",
   "/acc/acc_bss/AccordeonBass_n035.wav",
   "/acc/acc_bss/AccordeonBass_n038.wav",
   "/acc/acc_bss/AccordeonBass_n041.wav"
   ],
   
+  "acc_mrc" : [
+  "acc/acc_mrc/Acc_mrc_3_b.wav",
+"acc/acc_mrc/Acc_mrc_3_f.wav",
+"acc/acc_mrc/Acc_mrc_3_g-.wav",
+"acc/acc_mrc/Acc_mrc_4_b.wav",
+"acc/acc_mrc/Acc_mrc_4_d.wav",
+"acc/acc_mrc/Acc_mrc_4_f.wav",
+"acc/acc_mrc/Acc_mrc_4_g-.wav",
+"acc/acc_mrc/Acc_mrc_5_b.wav",
+"acc/acc_mrc/Acc_mrc_5_d.wav",
+"acc/acc_mrc/Acc_mrc_5_f.wav",
+"acc/acc_mrc/Acc_mrc_5_g-.wav",
+"acc/acc_mrc/Acc_mrc_6_d.wav",
+"acc/acc_mrc/Acc_mrc_6_f.wav",
+"acc/acc_mrc/Acc_mrc_6_g-.wav"
+  ],
+   
   "tg_vx_bus" : [
   "/tg_vx_bus/bus_001.wav",
   "/tg_vx_bus/bus_002.wav",
