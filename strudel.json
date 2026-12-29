@@ -1,5 +1,11 @@
  {
-
+ "acc" : [
+  "/acc/acc_bss/AccordeonBass_n032.wav",
+  "/acc/acc_bss/AccordeonBass_n035.wav",
+  "/acc/acc_bss/AccordeonBass_n038.wav",
+  "/acc/acc_bss/AccordeonBass_n041.wav"
+  ],
+  
   "tg_vx_bus" : [
   "/tg_vx_bus/bus_001.wav",
   "/tg_vx_bus/bus_002.wav",
